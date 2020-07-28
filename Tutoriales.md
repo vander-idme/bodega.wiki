@@ -15,23 +15,20 @@ Esta es una seccion para agregar tutoriales sobre las tecnologias que estamos ut
 ## Instalacion de WSL
 
 Pasos a seguir ...
-asd
-asd
-asd
-as
-dasd
-as
-das
-d
-as
-da
-sda
-sda
-sd
-a
-sd
-as
-d
+- 
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 
 
 
