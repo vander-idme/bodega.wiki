@@ -3,18 +3,14 @@ Esta es una seccion para agregar tutoriales sobre las tecnologias que estamos ut
 ## Lista de tutoriales
 
 1. Instalacion y configuracion de entorno
-    * [Instalacion de WSL]()
+    * [Instalacion de WSL](#instalacion-AWS)
     * [I'm an inline-style link](https://www.google.com)
     *
     *
     *
-1. [Primer apartado](#Primer apartado)
-2. [Segundo apartado](#id2)
-
-
 
 ---
-## Primer apartado
+<a name="instalacion-AWS"/>
 ## Instalacion de WSL
 
 Pasos a seguir ...
