@@ -35,7 +35,7 @@ Para este ejemplo instalaremos ubuntu 20.04, podriamos utilizar cualquier otra d
 ![windows terminal](https://i.imgur.com/jwL76jf.png)
 
 
-4. ** Una vez descargado nuestro ubuntu, nos pedira una configuracion basica **
+4. **Una vez descargado nuestro ubuntu, nos pedira una configuracion basica**
     - Abrimos ubuntu desde el buscador (icono de windows)
 
     ![busqueda](https://i.imgur.com/ofHmwVH.png)
@@ -49,6 +49,32 @@ Para este ejemplo instalaremos ubuntu 20.04, podriamos utilizar cualquier otra d
     - Confirmamos la contraseña y listo! si aparece la linea en verde ya estamos ready
 
     ![confirmacion](https://i.imgur.com/jsXzZrW.png)
+
+5. Integracion con windows
+    - abrimos la windows terminal desde el buscador
+    - damos al click en la flechita hacia abajo, alli podremos ver todas las terminales que tenemos disponibles, escogemos la de ubuntu
+
+    ![terminales](https://i.imgur.com/4w9Dlgj.png)
+
+    - si nos fijamos en la ruta tenemos ejemplo@DESKTOP-N4CR5RD:/mnt/c/Users/bodegon$
+    *ejemplo@DESKTOP-N4CR5RD:* es nuestro usuario en linux
+    */mnt/c/Users/bodegon$:* es la ruta de nuestro usuario en windows
+    
+    - asi que haremos los siguientes comandos
+
+    ```
+    cd Desktop
+    mkdir TallerSoftware
+    ```
+
+    - Si nos fijamos esta carpeta tambien ha sido creada en nuestro escritorio
+
+    ![desktop](https://i.imgur.com/3R0xJvc.png)
+
+Con esto ya podemos interactuar desde linux, aqui podremos instalar node y npm que nos servirá para el desarrollo de nuestro proyecto
+    
+
+
 
 
 ---
