@@ -10,11 +10,11 @@ Esta es una seccion para agregar tutoriales sobre las tecnologias que estamos ut
     *
 1. [Primer apartado](#id1)
 2. [Segundo apartado](#id2)
-<div id='id1' />
-## Primer apartado
+
+
 
 ---
-
+## Primer apartado
 ## Instalacion de WSL
 
 Pasos a seguir ...
