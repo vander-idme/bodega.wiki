@@ -8,7 +8,7 @@ Esta es una seccion para agregar tutoriales sobre las tecnologias que estamos ut
     *
     *
     *
-1. [Primer apartado](#primer apartado)
+1. [Primer apartado](#Primer apartado)
 2. [Segundo apartado](#id2)
 
 
