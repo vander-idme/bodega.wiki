@@ -4,6 +4,7 @@ Esta es una seccion para agregar tutoriales sobre las tecnologias que estamos ut
 
 1. Instalacion y configuracion de entorno
     * [Instalacion de WSL](#instalacion-AWS)
+    * [Integracion con VSCode](#integracion-VS)
     * [Instalacion de dependencias de desarrollo](#instalacion-dependencias)
 2. [Hola mundo en REACT](#hola-REACT)
     
@@ -78,27 +79,47 @@ Con esto ya podemos interactuar desde linux, aqui podremos instalar node y npm q
 
 
 ---
+
+<a name="integracion-VS"/>
+
+
+## Integracion con VSCode
+
+Para esto descargaremos un plugin de VSCode 
+
+- **Remote - WSL**
+
+![Descargar-Plugin](https://i.imgur.com/Q9E98Ur.png)
+
+- Iremos a nuestra terminal y crearemos un proyecto de prueba con los siguientes comandos
+
+```
+cd Desktop
+mkdir proyectoPrueba
+cd ProyectoPrueba
+```
+
+![proyectoPrueba](https://i.imgur.com/te8sHi1.png)
+
+- Ahora ejecutaremos el siguiente comando para abrir nuestro proyecto en vsCode desde linux, al ejecutarlo por primera vez se descargaran dependencias y luego se abrira una ventana de vscode con nuestro proyecto
+
+```
+code .
+```
+
+![code](https://i.imgur.com/Nor37DU.png)
+
+- Comprobaremos de que estamos desde linux fijandonos en la parte inferior de vscode
+
+![comprobacion](https://i.imgur.com/PAuTveU.png)
+
+---
+
 <a name="instalacion-dependencias"/>
 
 ## Instalacion de dependencias de desarrollo
 
-Pasos a seguir
-asd
-as
-d
-as
-d
-as
-d
-as
-d
-as
-d
-as
-d
-as
-d
-asd
+
 
 ---
 
@@ -106,18 +127,5 @@ asd
 
 ## Hola mundo en REACT
 
-Paso a seguir
-asd
-as
-d
-as
-d
-as
-d
-as
-d
-as
-d
-asd
 
 ---
