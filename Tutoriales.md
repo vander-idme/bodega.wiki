@@ -3,7 +3,7 @@ Esta es una seccion para agregar tutoriales sobre las tecnologias que estamos ut
 ## Lista de tutoriales
 
 1. Instalacion y configuracion de entorno
-    * [Instalacion de WSL](#instalacion de WSL)
+    * [Instalacion de WSL](https://www.google.com)
     * [I'm an inline-style link](https://www.google.com)
     *
     *
