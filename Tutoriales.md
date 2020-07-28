@@ -20,7 +20,7 @@ Pasos a seguir:
 
 Nos vamos a *Panel de control* -> *Programas* -> *Activar o Desactivar las caracteristicas de windows*
 
-![Habilitar wsl](https://imgur.com/KrtCEs1 "Habilitar wsl") 
+![Habilitar wsl](https://i.imgur.com/KrtCEs1.png "Habilitar wsl") 
 
 
 
