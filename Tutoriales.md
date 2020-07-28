@@ -14,24 +14,17 @@ Esta es una seccion para agregar tutoriales sobre las tecnologias que estamos ut
 
 ## Instalacion de WSL
 
-Pasos a seguir ...
-- 
--
--
--
--
--
--
--
--
--
--
--
--
--
+Pasos a seguir:
+
+1. **Activar la caracteristica de WSL(windows subsystem linux)**
+
+Nos vamos a *Panel de control* -> *Programas* -> *Activar o Desactivar las caracteristicas de windows*
+
+![Habilitar wsl](https://imgur.com/KrtCEs1 "Habilitar wsl") 
 
 
 
+---
 <a name="instalacion-dependencias"/>
 
 ## Instalacion de dependencias de desarrollo
