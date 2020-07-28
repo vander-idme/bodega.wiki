@@ -4,6 +4,10 @@ Esta es una seccion para agregar tutoriales sobre las tecnologias que estamos ut
 
 1. Instalacion y configuracion de entorno
     * [Instalacion de WSL(windows subsystem linux) en windows](#Instalacion de WSL)
+    *
+    *
+    *
+    *
 
 ---
 
